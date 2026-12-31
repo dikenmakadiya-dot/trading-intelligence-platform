@@ -1,6 +1,6 @@
 {
   "status": "HEALTHY",
-  "timestamp": "2026-12-30 23:03:18 IST",
+  "timestamp": "2026-12-31 18:12:33 IST",
   "database": {
     "database_path": "/home/runner/work/trading-intelligence-platform/trading-intelligence-platform/data/trading_platform.db",
     "integrity_ok": true,
@@ -12,13 +12,13 @@
       "strategy_kpis_history": 2,
       "backtest_trade_history": 486
     },
-    "checked_at": "2026-12-30 23:03:18"
+    "checked_at": "2026-12-31 18:12:33"
   },
   "data_source": {
     "path": "nifty750_historical_technical_data_5y.parquet",
     "exists": true,
     "size_mb": 60.24,
-    "last_modified": "2026-12-30 23:00:52"
+    "last_modified": "2026-12-31 18:10:10"
   },
   "universe": {
     "total_constituents": 750,
@@ -116,42 +116,42 @@
     }
   ],
   "backups": {
-    "total_snapshots": 21,
+    "total_snapshots": 22,
     "latest_snapshot": {
-      "snapshot_id": "snapshot_2026-12-30_230318_daily_screener",
-      "created_at_utc": "2026-12-30T23:03:18.810761+00:00",
-      "created_at_ist": "2026-12-30 23:03:18 IST",
+      "snapshot_id": "snapshot_2026-12-31_181233_daily_screener",
+      "created_at_utc": "2026-12-31T18:12:33.798916+00:00",
+      "created_at_ist": "2026-12-31 18:12:33 IST",
       "database_path": "/home/runner/work/trading-intelligence-platform/trading-intelligence-platform/data/trading_platform.db",
       "database_integrity_ok": true,
       "db_backup_size_bytes": 237568,
-      "db_backup_sha256": "58d35e2dfd8f79f12a69aead7618d978c749e00cb5ed7dafb5fbe2740c192aba",
+      "db_backup_sha256": "3b914b26cc583a8127194bde3589138e96183d62e398b24e90566a43d5d62cc7",
       "tables": {
         "market_regime_history": {
           "row_count": 1,
           "parquet_file": "market_regime_history.parquet",
           "parquet_size_bytes": 4886,
-          "parquet_sha256": "5972654c4a4eacd2a824248fd6bde214e049c2b2f926c3f3cda83d6891b8b376",
+          "parquet_sha256": "61dbaf26ace44982dbe7f3e4f6c27769f4e05f6b67fe6fc9c81a2c1c7f5d431b",
           "json_gz_file": "market_regime_history.json.gz",
-          "json_gz_size_bytes": 224,
-          "json_gz_sha256": "9dad9cb22de24c3a60d6a001f8beb9ac0c01d0d20657c8b02bdd55c4810854f8"
+          "json_gz_size_bytes": 223,
+          "json_gz_sha256": "4b1be4668ecd66ed504eddd4bf4c6a0081215fedc2ac81f9eed3b17b33482b44"
         },
         "daily_signals_history": {
           "row_count": 1,
           "parquet_file": "daily_signals_history.parquet",
           "parquet_size_bytes": 10849,
-          "parquet_sha256": "0526d1c4304f20ab859d7ccc06c538fdeb0bae5c1984decb95461926d584d59d",
+          "parquet_sha256": "1bfa9574125f95b5296b66eff820cbf73bab66214bf66fe59f1776d6bf1c7c2f",
           "json_gz_file": "daily_signals_history.json.gz",
           "json_gz_size_bytes": 507,
-          "json_gz_sha256": "45f0c5d361ffcff8e616df3e7362c821dd2630eec51f291e729bf9a565836dc5"
+          "json_gz_sha256": "956a42b2776f5583401e3e5f7ce1b2b7d5e9840654033e12a8bc14c16ea704a4"
         },
         "active_positions": {
           "row_count": 4,
           "parquet_file": "active_positions.parquet",
           "parquet_size_bytes": 13555,
-          "parquet_sha256": "47d24dbd80e147a856f69789de4d0543dc70b922b79631854b559b574e560369",
+          "parquet_sha256": "f45b57fa22960bef1b57961b4b0a9647a375144fdf0be3495eaf31db5a00a2b1",
           "json_gz_file": "active_positions.json.gz",
           "json_gz_size_bytes": 715,
-          "json_gz_sha256": "b051fc6a013539bb18c89f7c042270cddd3a366e9fb94b6021273fb3a80ec7a7"
+          "json_gz_sha256": "78f75221381c6345cce817406b661d74a0aa8bfd4747a5a9be84852c8b9fd897"
         },
         "strategy_kpis_history": {
           "row_count": 2,
@@ -160,7 +160,7 @@
           "parquet_sha256": "958061dcef354a5977939b1e73125ccd15e30cd60368a89526f0cc7de33f4231",
           "json_gz_file": "strategy_kpis_history.json.gz",
           "json_gz_size_bytes": 2008,
-          "json_gz_sha256": "c6e7b83f39fdd1a1baba2796953cd964c59ddc86d01a9fa5000e7934c92f0fd0"
+          "json_gz_sha256": "84fe392ee9ed92cad8ca2be029b3f03dab39efb60d5df58b804ec7e2a1dd383f"
         },
         "backtest_trade_history": {
           "row_count": 486,
@@ -169,13 +169,71 @@
           "parquet_sha256": "1f110da5af9a3b9f25511752cacc5ad4643a8ae78afbc843ea144c5804128233",
           "json_gz_file": "backtest_trade_history.json.gz",
           "json_gz_size_bytes": 29588,
-          "json_gz_sha256": "75653752fc3af4a59d2b39f7ce5c2b7a230d4bc19e00d66b2e7b407a1f2bb775"
+          "json_gz_sha256": "d47a6f1a1a5312bb3d8cd104d76a3140c13ead2fed24724df5b401f74974b828"
         }
       },
       "total_tables": 5,
       "tag": "daily_screener"
     },
     "snapshots_list": [
+      {
+        "snapshot_id": "snapshot_2026-12-31_181233_daily_screener",
+        "created_at_utc": "2026-12-31T18:12:33.798916+00:00",
+        "created_at_ist": "2026-12-31 18:12:33 IST",
+        "database_path": "/home/runner/work/trading-intelligence-platform/trading-intelligence-platform/data/trading_platform.db",
+        "database_integrity_ok": true,
+        "db_backup_size_bytes": 237568,
+        "db_backup_sha256": "3b914b26cc583a8127194bde3589138e96183d62e398b24e90566a43d5d62cc7",
+        "tables": {
+          "market_regime_history": {
+            "row_count": 1,
+            "parquet_file": "market_regime_history.parquet",
+            "parquet_size_bytes": 4886,
+            "parquet_sha256": "61dbaf26ace44982dbe7f3e4f6c27769f4e05f6b67fe6fc9c81a2c1c7f5d431b",
+            "json_gz_file": "market_regime_history.json.gz",
+            "json_gz_size_bytes": 223,
+            "json_gz_sha256": "4b1be4668ecd66ed504eddd4bf4c6a0081215fedc2ac81f9eed3b17b33482b44"
+          },
+          "daily_signals_history": {
+            "row_count": 1,
+            "parquet_file": "daily_signals_history.parquet",
+            "parquet_size_bytes": 10849,
+            "parquet_sha256": "1bfa9574125f95b5296b66eff820cbf73bab66214bf66fe59f1776d6bf1c7c2f",
+            "json_gz_file": "daily_signals_history.json.gz",
+            "json_gz_size_bytes": 507,
+            "json_gz_sha256": "956a42b2776f5583401e3e5f7ce1b2b7d5e9840654033e12a8bc14c16ea704a4"
+          },
+          "active_positions": {
+            "row_count": 4,
+            "parquet_file": "active_positions.parquet",
+            "parquet_size_bytes": 13555,
+            "parquet_sha256": "f45b57fa22960bef1b57961b4b0a9647a375144fdf0be3495eaf31db5a00a2b1",
+            "json_gz_file": "active_positions.json.gz",
+            "json_gz_size_bytes": 715,
+            "json_gz_sha256": "78f75221381c6345cce817406b661d74a0aa8bfd4747a5a9be84852c8b9fd897"
+          },
+          "strategy_kpis_history": {
+            "row_count": 2,
+            "parquet_file": "strategy_kpis_history.parquet",
+            "parquet_size_bytes": 16193,
+            "parquet_sha256": "958061dcef354a5977939b1e73125ccd15e30cd60368a89526f0cc7de33f4231",
+            "json_gz_file": "strategy_kpis_history.json.gz",
+            "json_gz_size_bytes": 2008,
+            "json_gz_sha256": "84fe392ee9ed92cad8ca2be029b3f03dab39efb60d5df58b804ec7e2a1dd383f"
+          },
+          "backtest_trade_history": {
+            "row_count": 486,
+            "parquet_file": "backtest_trade_history.parquet",
+            "parquet_size_bytes": 46129,
+            "parquet_sha256": "1f110da5af9a3b9f25511752cacc5ad4643a8ae78afbc843ea144c5804128233",
+            "json_gz_file": "backtest_trade_history.json.gz",
+            "json_gz_size_bytes": 29588,
+            "json_gz_sha256": "d47a6f1a1a5312bb3d8cd104d76a3140c13ead2fed24724df5b401f74974b828"
+          }
+        },
+        "total_tables": 5,
+        "tag": "daily_screener"
+      },
       {
         "snapshot_id": "snapshot_2026-12-30_230318_daily_screener",
         "created_at_utc": "2026-12-30T23:03:18.810761+00:00",
@@ -983,64 +1041,6 @@
             "json_gz_file": "backtest_trade_history.json.gz",
             "json_gz_size_bytes": 29588,
             "json_gz_sha256": "1076e65e3d7475ac274c746871bf73db64d6b1fb46de68a4fad0dd436ec21cbb"
-          }
-        },
-        "total_tables": 5,
-        "tag": "daily_screener"
-      },
-      {
-        "snapshot_id": "snapshot_2026-12-11_035107_daily_screener",
-        "created_at_utc": "2026-12-11T03:51:07.897150+00:00",
-        "created_at_ist": "2026-12-11 03:51:07 IST",
-        "database_path": "/home/runner/work/trading-intelligence-platform/trading-intelligence-platform/data/trading_platform.db",
-        "database_integrity_ok": true,
-        "db_backup_size_bytes": 237568,
-        "db_backup_sha256": "e5303b086c97fe534b86249d4b24b5d70f5de58f0f50c4a514b4ae9beb0a03e6",
-        "tables": {
-          "market_regime_history": {
-            "row_count": 1,
-            "parquet_file": "market_regime_history.parquet",
-            "parquet_size_bytes": 4893,
-            "parquet_sha256": "70d0ffe1e9e41160d5804a78dc499734c5199c69cc06acfd3f1733d49f9f6729",
-            "json_gz_file": "market_regime_history.json.gz",
-            "json_gz_size_bytes": 223,
-            "json_gz_sha256": "d417f25cc43684d4f3039487bb40aa4c9bb2c8e89e029390788da76cb0370f8e"
-          },
-          "daily_signals_history": {
-            "row_count": 1,
-            "parquet_file": "daily_signals_history.parquet",
-            "parquet_size_bytes": 10865,
-            "parquet_sha256": "1aeb1ca8bff5d84e9a7500140734376231ccd9ef214bcbc69db23af10cf83e3c",
-            "json_gz_file": "daily_signals_history.json.gz",
-            "json_gz_size_bytes": 507,
-            "json_gz_sha256": "df7f24e496794db2f6818882f60da94c575f22075879ca08e49e233049eab67e"
-          },
-          "active_positions": {
-            "row_count": 4,
-            "parquet_file": "active_positions.parquet",
-            "parquet_size_bytes": 13577,
-            "parquet_sha256": "587670fa4b09e59aefcc64a835d5a87c2940a04ff1265b847fb5b41538ec1e10",
-            "json_gz_file": "active_positions.json.gz",
-            "json_gz_size_bytes": 715,
-            "json_gz_sha256": "4b5d0b94a3d5eb957155950daaa48165d4eb911618d844b1b6f8680a1c0ac6fa"
-          },
-          "strategy_kpis_history": {
-            "row_count": 2,
-            "parquet_file": "strategy_kpis_history.parquet",
-            "parquet_size_bytes": 16212,
-            "parquet_sha256": "6fbd76c0193a82fa67193320da6797f6f9b8241c6adf8fa10691d78759bf2e49",
-            "json_gz_file": "strategy_kpis_history.json.gz",
-            "json_gz_size_bytes": 2008,
-            "json_gz_sha256": "bc68c96b3a72817d40c463d2306199bf34303b3da5dd3d455c36786e8da8228d"
-          },
-          "backtest_trade_history": {
-            "row_count": 486,
-            "parquet_file": "backtest_trade_history.parquet",
-            "parquet_size_bytes": 46171,
-            "parquet_sha256": "e547872f3e642f860f99c7a18ed42c646fe27bca8e317f0f675db7b792d2e0d0",
-            "json_gz_file": "backtest_trade_history.json.gz",
-            "json_gz_size_bytes": 29588,
-            "json_gz_sha256": "9334ff27e94f883d066b27d0773434bbc1be90a3e25c7aae65361c9f5705a54f"
           }
         },
         "total_tables": 5,
